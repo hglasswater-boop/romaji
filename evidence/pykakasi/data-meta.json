@@ -1,0 +1,14 @@
+{
+  "version": "2.3.0",
+  "sha256": {
+    "kanwadict4.db": "dbecf9679f2fb0f4729081e5ae9346ec19aa7e7e62dfc6ab0df466af2aa1c438",
+    "itaijidict4.db": "86f35a2d12d503d4e5e1960a955028c35b13a5c0d0634c1f69c95e325d81c7b1",
+    "hepburnhira3.db": "80375d807672d8ec53db9042a97ff367dde25cd12bbc64e2efa35be1dedeb094",
+    "halfkana3.db": "6c8b2ba3bbf4c7c0d7c8dd1a4fdcf4fb2c830d00245ad7b5722db5c3a9a5a992"
+  },
+  "conditions": {
+    "list": "['\u305d\u3093']"
+  },
+  "export_sha256": "668323d7f0c723c22e8643f7887b22a2403a5b0aa9cf1a8faf1f26dda3dd0bee",
+  "exporter_sha256": "e8c23ba6de3412c113adb8f04d86d9a05bcb17a072701fbfa3b19d03821ec324"
+}

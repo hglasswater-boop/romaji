@@ -1,0 +1,41 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        # The conversion is one answer on every host, but the embedded gzip dictionary and the 5,811
+        # replayed cases must decode identically everywhere the consumer builds.
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+      - name: gofmt check
+        shell: bash
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "not formatted:"
+            echo "$unformatted"
+            gofmt -d .
+            exit 1
+          fi
+      - name: vet
+        run: go vet ./...
+      - name: test
+        # -race needs cgo; the table load is behind a sync.Once and callers convert from several
+        # goroutines (folder naming during backup and restore).
+        run: go test ${{ matrix.os == 'ubuntu-latest' && '-race' || '' }} ./...

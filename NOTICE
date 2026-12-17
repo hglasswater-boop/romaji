@@ -1,0 +1,9 @@
+Pykakasi 2.3.0 native Go adaptation (2026-12-02).
+Original source copyright 2011-2021 Hiroshi Miura <miurahr@linux.com>.
+GPL-3.0-or-later; see COPYING.
+Source: https://codeberg.org/miurahr/pykakasi
+Pinned reference source and data hashes: evidence/pykakasi/.
+Go implementation and JSON dictionary representation are modified versions.
+Regenerate data with evidence/export_kakasi.py against the pinned library version, and the case fixture
+(testdata/golden/romaji.json) with evidence/gen_romaji.py. Both run against Pykakasi 2.3.0 installed in
+the application's container (host javrename, docker exec github-backup-web).

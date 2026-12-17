@@ -1,0 +1,12 @@
+{
+  "version": "2.3.0",
+  "sha256": {
+    "properties.py": "678a4795b4e71871cb596afa7841c44bd81767a0a09e8d1f666efd72d0b4850d",
+    "cli.py": "1227fb31f5e38f79f1e880540ebb50f7ee2faf5968b752ba25aba0b40e0020fa",
+    "legacy.py": "a0f46c1fc2aea450fc304953ff541d2c6f25b926ce99e2a69e142aa57846f1ac",
+    "kanji.py": "65fc0db1851e4ce367a090d6b345d1f4dab3eccb1dce98f1787975735d9d67f4",
+    "kakasi.py": "4c1b3af556d71cdef17a040ac71c7251388b403f9eaf70d6ec805086a68f4648",
+    "__init__.py": "72e0e656ee0f55c62d970179435a41baceae7020bcbe32708beab51d7bca48da",
+    "scripts.py": "4bc947dff833fca3cf43593ffe0b1292cd3d6d0d0f99804e2a7a2d6ad7ad74f1"
+  }
+}
